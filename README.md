@@ -1,12 +1,10 @@
-# Amazon-Alexa-Reviews
-
-## Watch Video: https://www.youtube.com/watch?v=6A2w-KYG4Ko
+# SENTIMENT-ANALYSIS
 
 ## HOW TO RUN
 
 Step 1: Clone the repository
 ```
-git clone https://github.com/Surbhit01/Amazon-Alexa-Reviews.git
+git clone https://github.com/vennela-236/Sentiment_Analysis.git
 ```
 
 Step 2: Open the cloned repository and create a conda environment. Activate the new environment
@@ -31,4 +29,3 @@ Step 5: The app will run on port 5000.
 ```
 localhost:5000
 ```
-## NOTE: The issue raised is fixed, please download the .zip folder and run it.
